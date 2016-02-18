@@ -1,6 +1,6 @@
-Un component est l'unité de base de tous les blocks. Un bloc est l'aggrégation de plusieurs components. Un component est composé d'une texture et de paramètres physiques.
+Un Component est l'unité de base de tous les Blocks. Un Block est l'aggrégation de plusieurs Components. Un Component est composé d'une texture et de paramètres physiques.
 
-Un component : 
+Un Component : 
 
 ```json
 {
