@@ -4,16 +4,15 @@ Un component :
 
 ```json
 {
-    id : 1,
-    name : 'azertyuiop',
-    texture : '/this/is/my/texture.png',
-    physics : {
-	passable : [
-	    'left',
-	    'right'
+    "id" : 1,
+    "name" : "azertyuiop",
+    "texture" : "/this/is/my/texture.png",
+    "physics" : {
+	"passable" : [
+	    "left",
+	    "right"
 	],
-	destructible: true,
-        //...et autres paramètres
+	"destructible": true
     }
 }
 ```
