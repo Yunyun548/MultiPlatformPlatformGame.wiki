@@ -15,5 +15,5 @@ Journée 2 - 25/02/2016 - Objectifs à atteindre :
 * Avoir un générateur de couloirs
 * Créer un projet WPF pour l'édition de "Block" avec des "Component"
 
-Journée 3 - 03/02/2016 - Objectifs à atteindre :
+Journée 3 - 03/03/2016 - Objectifs à atteindre :
 
