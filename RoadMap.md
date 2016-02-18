@@ -8,7 +8,7 @@ Journée 1 - 18/02/2016
   - Rédaction des croquis des modèles
 
 Journée 2 - 25/02/2016 - Objectifs à atteindre : 
-* Avoir un personnage opérationnel
+* Avoir un personnage opérationnel (Déplacement 4 directions, Collisions)
 * Créer les "Component" de base
 * Créer des "Block" (MOC)
 * Implémenter le chargement des données ("Component";"Block")
@@ -16,4 +16,7 @@ Journée 2 - 25/02/2016 - Objectifs à atteindre :
 * Créer un projet WPF pour l'édition de "Block" avec des "Component"
 
 Journée 3 - 03/03/2016 - Objectifs à atteindre :
+* Personnage abouti (Gravité, Action<T>)
+* Implémenter l'édition de "Block"
+* Génération Dynamique de "Level" en respectant des contraintes relatives aux "Block"
 
