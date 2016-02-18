@@ -5,7 +5,7 @@ Un component :
 ```json
 {
     id : 1,
-    name : 'azertyuiop'
+    name : 'azertyuiop',
     texture : '/this/is/my/texture.png',
     physics : {
 	passable : [
