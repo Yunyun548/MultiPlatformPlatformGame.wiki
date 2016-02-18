@@ -1,3 +1,3 @@
-Un Level est un ensemble de Blocks générés par Chunks. Un Chunk possède une entrée sur la face de gauche et une sortie sur la face de droite. La position de l'entrée du prochain chunck étant déterminé par la position de la sortie du précédent.
+Un Level est un ensemble de Blocks générés par Chunks. Un Chunk possède une entrée sur la face de gauche et une sortie sur la face de droite. La position de l'entrée du prochain Chunck étant déterminé par la position de la sortie du précédent.
 
 Les Blocks composant un Chunck doivent permettre d'aller de l'entrée à la sortie. Ils peuvent permettre d'aller n'importe où dans le Chunk sans autoriser la sortie par le haut ou le bas. Ils peuvent permettre plusieurs chemins de l'entrée vers la sortie et autoriser les culs de sac. Il n'y a par contre qu'une entrée et qu'une sortie.
