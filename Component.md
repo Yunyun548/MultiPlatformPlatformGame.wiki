@@ -8,11 +8,11 @@ Un Component :
     "name" : "azertyuiop",
     "texture" : "/this/is/my/texture.png",
     "physics" : {
-	"passable" : [
-	    "left",
-	    "right"
-	],
-	"destructible": true
+        "passable" : [
+            "left",
+            "right"
+        ],
+        "destructible": true
     }
 }
 ```
