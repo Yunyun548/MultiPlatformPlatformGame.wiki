@@ -25,7 +25,13 @@ Afin qu'il soit terminé, il est nécessaire d'ajouter :
 * La possibilité d'ajouter des composants
 * Une fonctionnalité permettant d'exporter un bloc et ses composants affiliés
 * La sauvegarde des blocs en base de données
-Ses fonctionnalités seont ajoutées pendant la journée 3
+
+Ces fonctionnalités seront ajoutées pendant la journée 3
+
+Le générateur de niveau est constitué de plusieurs parties :
+* Le chargement des blocs et components à partir des fichiers de définition. (fait)
+* La génération d'un labyrinthe avec un début et une fin. (fait)
+* Analyse des blocks pour définir leur traversabilité et pouvoir ainsi correctement choisir quel block placer dans le labyrinthe généré. (en cours)
 
 Journée 3 - 03/03/2016 - Objectifs à atteindre :
 * Personnage abouti (Gravité, Action<T>)
