@@ -25,7 +25,7 @@ Afin qu'il soit terminé, il est nécessaire d'ajouter :
 * La possibilité d'ajouter des composants
 * Une fonctionnalité permettant d'exporter un bloc et ses composants affiliés
 * La sauvegarde des blocs en base de données
-
+Ses fonctionnalités seont ajoutées pendant la journée 3
 
 Journée 3 - 03/03/2016 - Objectifs à atteindre :
 * Personnage abouti (Gravité, Action<T>)
