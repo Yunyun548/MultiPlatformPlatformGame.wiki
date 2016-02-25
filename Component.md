@@ -8,6 +8,7 @@ Un Component :
     "name" : "azertyuiop",
     "texture" : "/this/is/my/texture.png",
     "physics" : {
+        "solid": true,
         "traversable" : [
             "left",
             "right"
