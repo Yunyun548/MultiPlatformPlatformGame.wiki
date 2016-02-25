@@ -15,6 +15,18 @@ Journée 2 - 25/02/2016 - Objectifs à atteindre :
 * Avoir un générateur de couloirs
 * Créer un projet WPF pour l'édition de "Block" avec des "Component"
 
+
+Journal du capitaine - Jour 2 - Entrée 1 :
+![editor-screencap](http://i.imgur.com/Ce1VRqX.png)
+
+L'éditeur de bloc permet de créer des blocs à partir d'une liste de composants enregistrés en base de données.
+
+Afin qu'il soit terminé, il est nécessaire d'ajouter : 
+* La possibilité d'ajouter des composants
+* Une fonctionnalité permettant d'exporter un bloc et ses composants affiliés
+* La sauvegarde des blocs en base de données
+
+
 Journée 3 - 03/03/2016 - Objectifs à atteindre :
 * Personnage abouti (Gravité, Action<T>)
 * Implémenter l'édition de "Block"
