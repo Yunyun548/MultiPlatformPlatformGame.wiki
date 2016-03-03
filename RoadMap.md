@@ -38,3 +38,5 @@ Journée 3 - 03/03/2016 - Objectifs à atteindre :
 * Implémenter l'édition de "Block"
 * Génération Dynamique de "Level" en respectant des contraintes relatives aux "Block"
 
+Généreteur simple de niveaux fonctionnel
+Reste à intégrer de nouvelles règles de gameplay pour gérer des situations plus complexes.
