@@ -23,8 +23,8 @@ L'éditeur de bloc permet de créer des blocs à partir d'une liste de composant
 
 Afin qu'il soit terminé, il est nécessaire d'ajouter : 
 * La possibilité d'ajouter des composants
-* Une fonctionnalité permettant d'exporter un bloc et ses composants affiliés
-* La sauvegarde des blocs en base de données
+* Une fonctionnalité permettant d'exporter un bloc et ses composants affiliés (Ajouté)
+* La sauvegarde des blocs en base de données (Ajouté)
 
 Ces fonctionnalités seront ajoutées pendant la journée 3
 
