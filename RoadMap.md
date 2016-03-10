@@ -40,3 +40,18 @@ Journée 3 - 03/03/2016 - Objectifs à atteindre :
 
 Généreteur simple de niveaux fonctionnel
 Reste à intégrer de nouvelles règles de gameplay pour gérer des situations plus complexes.
+
+Journée 4 - 10/03/2016
+* Web Editor : 
+ - Fin de la sauvegarde des composants et de leurs images
+ - La partie Asp.Net a rattrapé son retard sur la partie Symfony
+
+L'edition semble aboutie, l'équipe attaché à l’éditeur a donc pu renforcer l'équipe gameplay.
+Nous avons travaillé pour permettre l'injection des sprites issu des composants.
+Une fois une solution trouvé et le merge accompli, nous avons mis en place une interface simpliste pour pouvoir lancer le jeux, et recommencer le niveau.
+
+
+
+
+
+
